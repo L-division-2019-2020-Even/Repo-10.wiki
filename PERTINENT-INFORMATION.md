@@ -57,8 +57,7 @@ _***       Windsor street sweeping machine**_
 
 By the 1840s, Manchester, England, had become known as the first industrial city. Manchester had one of the largest textile industries of that time. As a result, the robust metropolis was said to be England’s unhealthiest place to live.[1] In response to this unsanitary environment, Joseph Whitworth invented the mechanical street sweeper. The street sweeper was designed with the primary objective to remove rubbish from streets in order to maintain aesthetic goals and safety.[2][3]
 
-![](https://en.wikipedia.org/wiki/File:Illustrirte_Zeitung_(1843)_06_006_1_Whitworth%27s_Stra%C3%9Fenreinigungsmaschine.PNG)
-
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Illustrirte_Zeitung_%281843%29_06_006_1_Whitworth%27s_Stra%C3%9Fenreinigungsmaschine.PNG/220px-Illustrirte_Zeitung_%281843%29_06_006_1_Whitworth%27s_Stra%C3%9Fenreinigungsmaschine.PNG)
 **References**
 1.	"A Brief History of Manchester". 
 2.	•  Pitt R, Bannerman R, Sutherland R, 2004. The role of street cleaning in stormwater management, Environmental and Water Resources Institute of the American Society of Civil Engineers. 1-8 
