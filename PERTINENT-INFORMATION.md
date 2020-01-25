@@ -34,11 +34,11 @@ Product Contamination - Debris in manufacturing facilities can become airborne a
 
 ### 2. Some  projects  related  to  sweeping  machines  are :
 
-_***	TURBO TIGER SWEEPER MACHINE**_
+_***TURBO TIGER SWEEPER MACHINE**_
 ![](https://images-na.ssl-images-amazon.com/images/I/61R71xLlwEL._SY450_.jpg)
 
 
-_***       Windsor street sweeping machine**_
+_***Windsor street sweeping machine**_
 ![](https://img.archiexpo.com/images_ae/photo-g/51214-1457229.jpg)
 
 * High Productivity
