@@ -3,12 +3,12 @@
 ## GATHERING PERTINENT INFORMATION
 
 ### Need statement 
-      A mall in Hubballi is facing a shortage of human labour to clean the floor. They wish to automate this process by installing floor cleaning bots in the mall. There is a need to design a robot which helps in maintaining cleanliness in the mall.
+A mall in Hubballi is facing a shortage of human labour to clean the floor. They wish to automate this process by installing floor cleaning bots in the mall. There is a need to design a robot which helps in maintaining cleanliness in the mall.
 
 
 ### Why sweeping is important ?
 
-      Product Contamination - Debris in manufacturing facilities can become airborne and contaminate products that are in production leading to costly waste. Furthermore, products that have been stored and become a settling place for dust require cleaning. Sweeping helps to minimize and eliminate this situation.
+Product Contamination - Debris in manufacturing facilities can become airborne and contaminate products that are in production leading to costly waste. Furthermore, products that have been stored and become a settling place for dust require cleaning. Sweeping helps to minimize and eliminate this situation.
 
 
 • Appearance - Soil that accumulates in a facility leads to a poor first impression. Sweepers are a productive method for safely and effectively, productively removing soil when vacuuming is not practical. Battery-powered sweepers do not have cords and therefore do not have the same liability as a vacuum for day cleaning.
@@ -72,7 +72,7 @@ By the 1840s, Manchester, England, had become known as the first industrial city
 |          Motor                |Conversion of electrical energy to mechanical energy               |
 |         Battery               |Electrochemistry                                                   |
 |   Ultra sonic sensor          |Which acts as SONAR                                                |
-| 3 fabric roller brushes       |Which throughout dust particle from floor                         |
+| 3 fabric roller brushes       |Which throughout dust particle from floor                          |
 
 **Above Information is collected from website link**
 ***
@@ -81,7 +81,8 @@ https://www.nasscoinc.com/_media/pdf/Windsor-Soil-Prevention-Sweeper-Guide-Abrid
 https://en.wikipedia.org/wiki/Street_sweeper
 
 https://www.archiexpo.com/prod/windsor/product-51214-151317.html
- for videos
+ 
+for videos
 
 https://youtu.be/ptgnlgt5k5A 
 
