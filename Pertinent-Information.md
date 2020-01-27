@@ -2,6 +2,11 @@
 
 ## GATHERING PERTINENT INFORMATION
 
+
+### Introduction :
+Sweeping is basic method to clean the floor which is tradition following from many years. Soil and debris that are allowed to accumulate on the floor can become hazards. Sweeping is an effective means of removing the soil and debris to reduce this risk.
+
+
 ### Need statement 
 A mall in Hubballi is facing a shortage of human labour to clean the floor. They wish to automate this process by installing floor cleaning bots in the mall. There is a need to design a robot which helps in maintaining cleanliness in the mall.
 
