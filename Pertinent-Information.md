@@ -27,8 +27,7 @@ Product Contamination - Debris in manufacturing facilities can become airborne a
 
 
 ### 1. Why Overthrow system is better than the DirectThrow system in machine ?
-
-(![](https://raw.githubusercontent.com/Sharat-kumar/Sharat-MK-42-/master/Aa.bmp))
+![](https://github.com/L-division-2019-2020-Even/Repo-10/commit/da451467fb4f8b32192a1b2e22f7b2fa8b36d016)
 
 
 
