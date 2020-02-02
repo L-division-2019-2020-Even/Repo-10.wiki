@@ -29,16 +29,25 @@
 ||Efficiency|+|
 |Concept 2|
 ||Fully automatic|+|
-||Battery|0|
-||Portable and durable|-|
-||User friendly|0|
+||Battery|-|
+||Portable and durable|++|
+||User friendly|++|
 ||Efficiency|+|
-|Concept 2|
+|Concept 3|
 ||Fully automatic|+|
-||Battery|0|
-||Portable and durable|-|
-||User friendly|0|
-||Efficiency|+|
+||Battery|+|
+||Portable and durable|+|
+||User friendly|+|
+||Efficiency|0|
+|Concept 4|
+||Fully automatic|DATUM|
+||Battery|DATUM|
+||Portable and durable|DATUM|
+||User friendly|DATUM|
+||Efficiency|DATUM|
+
+
+
 
 
 
