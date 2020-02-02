@@ -8,14 +8,13 @@ Welcome to the LIONKING wiki!
 |2.	|Is the machine semi-automatic/ fully-automatic? |The machine should be semi-automatic  |       Objective     |                                            		  
 |3.	|What should be the working duration of the machine?    |3 hours continuously     |	               Constraint                |
 |4.	|What is the budget required for the  machine?  |3000 Rs	              |                Constraint         |       
-|5.	|Within what time it should be delivered?   |2 months                 |                Constraint                |           
-|6.	|Is it a sweeping machine/a mopping machine?      | Sweeping machine        |                Objective            |             
-|7.	|Whether it should be easily portable?      |Yes,It should be portable and durable.|                Objective |                
-|8.	|What should be the weight of the machine?  | 2-2.5 Kg                |                Constraint                |               
-|9.	|Can we make the machine which works on alternative sources  of energy?|No, It should be battery operated.  |Objective|                                                               
-|10.	|What other features are expected in the machine?   |clean the floor properly,sense the obstacles,collect dust particles. |                Function                  |                                                                  
-|11.	|Do you need voice recognition to control the machine?   |Yes                      |                Function     |
-|12.	|Should the machine be user friendly?               |Yes                      |                Objective |                                                  
+|5.	|Within what time it should be delivered?   |2 months                 |                Constraint           |                
+|6.	|Whether it should be easily portable?      |Yes,It should be portable and durable.|                Objective |                
+|7.	|What should be the weight of the machine?  | 2-2.5 Kg                |                Constraint                |               
+|8.	|Can we make the machine which works on alternative sources  of energy?|No, It should be battery operated.  |Objective|                                                               
+|9.	|What other features are expected in the machine?   |clean the floor properly,sense the obstacles,collect dust particles. |                Function                  |                                                                  
+|10.	|Do you need voice recognition to control the machine?   |Yes                      |                Function     |
+|11.	|Should the machine be user friendly?               |Yes                      |                Objective |                                                  
 ## 1.2 Basic survey and requirements
 |_Sl.NO_ |  _Observation from Surveys_    |    _Requirements_                                                            |
 |--------|--------------------------------|------------------------------------------------------------------------------|
@@ -30,10 +29,9 @@ Step 1: Prepare a list of design objectives
 |_Sl.No_|  _Objectives_    |
 |-------|------------------|
 |1.	|Semi-automatic.   |
-|2.	|Sweeping machine. |
-|3.	|Battery operated  |
-|4.     |Portable and durable|
-|5.     |User friendly|
+|2.	|Battery operated  |
+|3.     |Portable and durable|
+|4.     |User friendly|
 
 Problem definition version 1.1:  Design a floor moping machine which is able to do hygienic and accurate process.
 ## 1.4:Identify constraints
