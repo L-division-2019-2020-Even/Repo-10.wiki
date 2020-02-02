@@ -5,7 +5,7 @@ Welcome to the LIONKING wiki!
 |_Sl.NO_|                 _Questions_               |         _Answers_       |    _Objectives/Constraints/Functions_    |
 |-------|-------------------------------------------|-------------------------|------------------------------------------|
 |1.	|What should be the size of the machine?    |Dimensions:1feet x 1feet|                Constraint                |             
-|2.	|Is the machine semi-automatic/ fully-automatic? |The machine should be semi-automatic  |       Objective     |                                            		  
+|2.	|Is the machine semi-automatic/ fully-automatic? |The machine should be fully-automatic  |       Objective     |                                            		  
 |3.	|What should be the working duration of the machine?    |3 hours continuously     |	               Constraint                |
 |4.	|What is the budget required for the  machine?  |3000 Rs	              |                Constraint         |       
 |5.	|Within what time it should be delivered?   |2 months                 |                Constraint           |                
@@ -28,12 +28,12 @@ Step 1: Prepare a list of design objectives
 
 |_Sl.No_|  _Objectives_    |
 |-------|------------------|
-|1.	|Semi-automatic.   |
+|1.	|Fully-automatic.   |
 |2.	|Battery operated  |
 |3.     |Portable and durable|
 |4.     |User friendly|
 
-Problem definition version 1.1:  Design a floor moping machine which is able to do hygienic and accurate process.
+Problem definition version 1.1:  Design a floor sweeping machine which is able to do hygienic and accurate process.
 ## 1.4:Identify constraints
 Step 1:Prepare a list of design constraints
 
@@ -45,7 +45,7 @@ Step 1:Prepare a list of design constraints
 |4.     |Machine should be delivered in 2 months.            |                                                             
 |5.     |Weight of the machine should be about 2 - 2.5 kg.   |
 
-Problem definition version 1.2:-  Design a floor moping machine which is able to do accurate and hygienic process. It should be portable and user friendly. Machine should not exceed the size 1x1 feet. It should work for 3 hours continuously. Required budget should not exceed Rs 2500. Weight of the machine should be 2 to 2.5 kg and it should be delivered within 2 months.
+Problem definition version 1.2:-  Design a floor sweeping machine which is able to do accurate and hygienic process. It should be portable and user friendly. Machine should not exceed the size 1x1 feet. It should work for 3 hours continuously. Required budget should not exceed Rs 2500. Weight of the machine should be 2 to 2.5 kg and it should be delivered within 2 months.
 ## 1.5 Establish Functions
 Step 1: Prepare a list of design function
 
@@ -56,7 +56,7 @@ Step 1: Prepare a list of design function
 |3.      |It should stop and give indication if the obstacles present in front of it.|
 |4.      |It should collect the dust.                                                |
 
-Problem definition version 1.3:Design a floor moping machine which is able to do hygienic process. It should be portable and user friendly. Machine should not exceed the size 1 x 1 feet .It should not exceed Rs. 3000. Weight of the machine should be 2 to 2.5 kg and it should be delivered within 2 months. It should be able to clean the floor properly.  It should follow the voice command. It should stop and give indication if the obstacles present in front of it. .
+Problem definition version 1.3:Design a floor sweeping machine which is able to do hygienic process. It should be portable and user friendly. Machine should not exceed the size 1 x 1 feet .It should not exceed Rs. 3000. Weight of the machine should be 2 to 2.5 kg and it should be delivered within 2 months. It should be able to clean the floor properly.  It should follow the voice command. It should stop and give indication if the obstacles present in front of it. .
 
 
 
