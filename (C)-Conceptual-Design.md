@@ -23,6 +23,9 @@
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(4).png)
 
+
+
+
 ## 2.3 Functional Clustering 
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(5).png)
@@ -33,3 +36,7 @@
       3. User interaction. 
       4. Give indications.
       5. Case the machine.
+
+## Morphological chart
+
+![](## Morphological chart)
