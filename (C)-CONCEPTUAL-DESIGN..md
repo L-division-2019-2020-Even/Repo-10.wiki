@@ -17,3 +17,5 @@
 |13.|Stores dust.|
 |14.|Indicates process completion.|
 |15.|Indicates battery low.| 
+
+## 2.2 Function tree 
