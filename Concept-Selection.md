@@ -1,6 +1,6 @@
 # Concept Selection
 ## Weightage to objectives
-|_Sl.No_|  _Objectives_    |_Weightage|
+|_Sl.No_|  _Objectives_    |_Weightage_|
 |-------|------------------|----------|
 |1.	|Fully-automatic    |9|
 |2.	|Battery operated  |5|
