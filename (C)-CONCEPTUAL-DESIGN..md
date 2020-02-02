@@ -26,3 +26,10 @@
 ## 2.3 Functional Clustering 
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(5).png)
+
+### 2.3.1 Sub Systems Identified 
+      1. Cleans Floor.
+      2. Collect Dust.
+      3. User interaction. 
+      4. Give indications.
+      5. Case the machine.
