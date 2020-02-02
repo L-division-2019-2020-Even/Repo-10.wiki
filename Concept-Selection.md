@@ -22,29 +22,29 @@
 |_Concepts_|_Objectives_|_Scores given_|_Justification_|
 |----------|------------|--------------|---------------|
 |Concept 1|
-||Fully automatic|+|
-||Battery|0|
-||Portable and durable|-|
-||User friendly|0|
-||Efficiency|+|
+||Fully automatic|+|It doesn't require user for its mobility|
+||Battery operated|0|It consumes same power as the DATUM|
+||Portable and durable|-|It has more weight|
+||User friendly|0|It is difficult to maintain|
+||Efficiency|+|Quickly collects dust|
 |Concept 2|
-||Fully automatic|+|
-||Battery|-|
-||Portable and durable|++|
-||User friendly|++|
-||Efficiency|+|
+||Fully automatic|+|It doesn't require user for its mobility|
+||Battery operated|-|It requires more power because of excessive motors|
+||Portable and durable|++|It is easy to move due to less weight||
+||User friendly|++|It is more easy to dispose dust|
+||Efficiency|+|Floor cleaning is easier because of more brushes|
 |Concept 3|
-||Fully automatic|+|
-||Battery|+|
-||Portable and durable|+|
-||User friendly|+|
-||Efficiency|0|
+||Fully automatic|+|It doesn't require user for its mobility|
+||Battery operated|+|It requires less power because of single brush|
+||Portable and durable|+|It is easy to carry|
+||User friendly|+| it is easy to dispose dust|
+||Efficiency|0|It takes time to clean floor because of single brush|
 |Concept 4|
-||Fully automatic|DATUM|
-||Battery|DATUM|
-||Portable and durable|DATUM|
-||User friendly|DATUM|
-||Efficiency|DATUM|
+||Fully automatic|DATUM|It requires user for its mobility|
+||Battery operated|DATUM|It consumes average power because of vaccum system|
+||Portable and durable|DATUM|It is bulky|
+||User friendly|DATUM|It is difficult to handle|
+||Efficiency|DATUM|It is quite efficient|
 
 
 
