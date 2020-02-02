@@ -1,1 +1,19 @@
-# CONCEPTUAL DESIGN.
+# 2. Conceptual Design and Product Architecture .
+##  2.1 Establishing Functions.
+| _Sl.No_ | _Functions_ |
+|---------|-------------|
+|1.|Movable|
+|2.|Indicate on/off.|
+|3.|Indicate process.|
+|4.|Hold brushes.|
+|5.|Rotate brushes.|
+|6.|Move brushes.|
+|7.|Cleans the floor.|
+|8.|Indicates obstacle.|
+|9.|Accept commands.|
+|10.|Read command.|
+|11.|Collects dust.
+|12.|Holds dustbin.|
+|13.|Stores dust.|
+|14.|Indicates process completion.|
+|15.|Indicates battery low.| 
