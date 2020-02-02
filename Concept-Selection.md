@@ -23,5 +23,22 @@
 |----------|------------|--------------|---------------|
 |Concept 1|
 ||Fully automatic|+|
+||Battery|0|
+||Portable and durable|-|
+||User friendly|0|
+||Efficiency|+|
+|Concept 2|
+||Fully automatic|+|
+||Battery|0|
+||Portable and durable|-|
+||User friendly|0|
+||Efficiency|+|
+|Concept 2|
+||Fully automatic|+|
+||Battery|0|
+||Portable and durable|-|
+||User friendly|0|
+||Efficiency|+|
+
 
 
