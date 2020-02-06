@@ -27,7 +27,7 @@
 
 ## 2.3 Functional Clustering 
 
-
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/usman%20shaikh.png)
 
 ### 2.3.1 Sub Systems Identified 
       1. Cleans Floor.
