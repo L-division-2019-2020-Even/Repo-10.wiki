@@ -34,7 +34,7 @@
       2. Collect Dust.
       3. User interaction. 
       4. Give indications.
-      5. Case the machine.
+
 
 ## Morphological chart
 
