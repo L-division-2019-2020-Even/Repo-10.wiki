@@ -21,7 +21,7 @@
 ## 2.2 Function tree 
 
 
-![](https://github.com/L-division-2019-2020-Even/Repo-10)
+
 
 
 
