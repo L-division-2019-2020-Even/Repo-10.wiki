@@ -46,6 +46,8 @@
 ||User friendly|DATUM|It is difficult to handle|
 ||Efficiency|DATUM|It is quite efficient|
 
+Selected Concept
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/IMG_20200212_192445.jpg)
 
 
 
