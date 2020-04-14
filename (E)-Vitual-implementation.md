@@ -20,7 +20,7 @@ FRONT VIEW
 # CIRCUIT DIAGRAM OF THE PROJECT
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Explo.jpeg)
 
-#SIMULINK MODEL OF SUBSYSTEMS
+# SIMULINK MODEL OF SUBSYSTEMS
 
 ### MOVING UNIT
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/2020-04-14%20(8).png)
