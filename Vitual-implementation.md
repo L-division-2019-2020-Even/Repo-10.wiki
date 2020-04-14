@@ -14,8 +14,8 @@ FRONT VIEW
 
 ### MOVING UNIT
 
-### CIRCUIT DIAGRAM OF THE PROJECT
+# CIRCUIT DIAGRAM OF THE PROJECT
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Explo.jpeg)
 
-### FUNCTION SPECIFICATIONS
+# FUNCTION SPECIFICATIONS
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(21).png)
