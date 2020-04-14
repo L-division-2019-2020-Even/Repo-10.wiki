@@ -19,10 +19,13 @@
 
 # CIRCUIT DIAGRAM OF SUBSYSTEMS
 
-###  CLEANING UNIT
+###  CLEANING UNIT CIRCUIT
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/cleaning_circuit.png)
 
+### SENSING UNIT CIRCUIT
+
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/sensing_circuit.png)
 
 
 # CIRCUIT DIAGRAM OF THE PROJECT
