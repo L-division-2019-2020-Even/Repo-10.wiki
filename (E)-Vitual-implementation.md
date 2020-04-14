@@ -8,9 +8,9 @@
 ### MOVING UNIT
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(11).png)
 
-# 3D MODEL FULLY ASSEMBLED MODEL
+# 3D MODEL FULLY ASSEMBLED.
 
-
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Assembeled_3D_model.png)
 
 
 # CIRCUIT DIAGRAM OF SUBSYSTEMS
