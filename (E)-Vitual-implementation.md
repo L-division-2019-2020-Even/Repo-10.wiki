@@ -10,7 +10,7 @@
 
 ### CASING UNIT
 
-![](https://github.com/L-division-2019-2020-Even/Repo-10/commit/c4f83d3ecb4b4291f51d728a002f554f3c467e60)
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/casing.png)
 
 # 3D MODEL FULLY ASSEMBLED.
 
