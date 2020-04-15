@@ -14,7 +14,7 @@
 
 ### CASING UNIT
 
-![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/casing.png)
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Casing%20(2).png)
 
 # 3D MODEL FULLY ASSEMBLED.
 
