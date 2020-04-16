@@ -45,5 +45,9 @@
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/2020-04-14%20(7).png)
 
+### CLEANING UNIT
+
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/WhatsApp%20Image%202020-04-15%20at%2010.33.18%20PM.jpeg)
+
 # FUNCTION SPECIFICATIONS
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(21).png)
