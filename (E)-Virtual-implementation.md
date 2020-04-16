@@ -32,7 +32,7 @@
 
 ### SENSING UNIT CIRCUIT
 
-![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/sensing_circuit.png)
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/sensing.png)
 
 
 # CIRCUIT DIAGRAM OF THE PROJECT
