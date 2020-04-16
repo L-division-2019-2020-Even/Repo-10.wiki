@@ -52,5 +52,41 @@
 # FUNCTION SPECIFICATIONS
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(21).png)
 
+# BATTERY SIZING AND MOTOR SIZING
+
+Motor sizing
+
+1. Wheels :
+
+Approximate Weight of Bot = 3 kg
+
+Number of DC motors = 2
+
+Weight acting on each DC motor = M = 3/2 kg = 1.5 kg
+
+Radius of wheel = R = 0.05 m
+
+Co-efficient of friction = 0.3
+
+g = 9.8 m/s^2
+
+Force = F = Co-efficient of friction x M x g = 4.41 N
+
+Torque = T = F x R = 0.2205 N-m = 2.2484 kg-cm
+
+Total Torque = T x Factor of safety (FOS) = T x 1.5 = 3.3726 kg-cm
+
+Therefore , we require 2 30 rpm DC motor for the front wheels.
+
+2. Brushes:
+We require three 200 rpm DC motors for brushes.
+
+Battery sizing
+
+Required mAh = number of hours x number of motors x Current for 1 motor ( loaded condition ) = 1 x 5 x 300 mAh = 1500 mAh = 1.5 Ah
+
+Therefore , we require a 1.5 Ah battery to run the bot for 1 hour.
+
 ### ZIP FILE OF 3D MODEL
+
 https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/3D%20model.zip
