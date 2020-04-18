@@ -1,6 +1,6 @@
 # Interface performance specification
 
-### Sub system identified
+## Sub system identified
 
 1.Moving unit
 
@@ -12,24 +12,45 @@
 
 | **Moving Unit** |Cleaning and storing unit | Casing and sensing Unit |
 |------------|-----------------------|--------------|
-| **Material Interaction**| No | No |
-| **Data Interaction** | Yes | Yes |
-| **Spatial Interaction** | Yes | No |
+| **Material Interaction**| -- | -- |
+| **Data Interaction** | -- | -- |
+| **Spatial Interaction** | Yes | -- |
 
 
 
 | **Cleaning and storing unit** | Moving Unit | Casing and sensing Unit |
 |------------|-----------------------|--------------|
-| **Material Interaction** | No | No |
-| **Data Interaction** | No | No |
-| **Spatial Interaction**| No |Yes |
+| **Material Interaction** | -- | -- |
+| **Data Interaction** | -- | -- |
+| **Spatial Interaction**| -- |Yes |
 
 
 
 | **Casing and sensing Unit** |Cleaning and storing unit | Moving Unit|
 |------------|-----------------------|--------------|
-| **Material Interaction**| No | No |
+| **Material Interaction**| -- | -- |
 | **Data Interaction** | Yes | Yes |
-| **Spatial Interaction** | Yes | Yes |
+| **Spatial Interaction** | -- | Yes |
+
+### 1
+| **Moving Unit** |Cleaning and storing unit | Casing and sensing Unit |
+|------------|-----------------------|--------------|
+| **Material Interaction**| -- | -- |
+| **Data Interaction** | -- | -- |
+| **Spatial Interaction** |Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom.  | -- |
+
+### 2
+| **Cleaning and storing unit** | Moving Unit | Casing and sensing Unit |
+|------------|-----------------------|--------------|
+| **Material Interaction** | -- | -- |
+| **Data Interaction** | -- | -- |
+| **Spatial Interaction**| -- | Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom.|
 
 
+### 3
+
+| **Casing and sensing Unit** |Cleaning and storing unit | Moving Unit|
+|------------|-----------------------|--------------|
+| **Material Interaction**| -- | -- |
+| **Data Interaction** | Specification: 1.sensors will detect obstacles within 20cm.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           2.The rotation of brushes stops when any obstacle detects within the 20cm | Specification: 1.sensors will detect obstacles within 20cm the bot will stop. 2.Again starts when user command is given.  |
+| **Spatial Interaction** | -- |Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom. |
