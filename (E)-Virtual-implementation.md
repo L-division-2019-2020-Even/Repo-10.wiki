@@ -53,7 +53,7 @@
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(13).png)
 
 # FUNCTION SPECIFICATIONS
-![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(21).png)
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(14).png)
 
 # BATTERY SIZING AND MOTOR SIZING
 
