@@ -14,7 +14,7 @@
 |------------|-----------------------|--------------|
 | **Material Interaction**| -- | -- |
 | **Data Interaction** | -- | -- |
-| **Spatial Interaction** | Yes | -- |
+| **Spatial Interaction** | Yes | Yes|
 
 
 
@@ -22,7 +22,7 @@
 |------------|-----------------------|--------------|
 | **Material Interaction** | -- | -- |
 | **Data Interaction** | -- | -- |
-| **Spatial Interaction**| -- |Yes |
+| **Spatial Interaction**| Yes |Yes |
 
 
 
@@ -37,14 +37,14 @@
 |------------|-----------------------|--------------|
 | **Material Interaction**|         --         |                 --           |
 | **Data Interaction** |                 --         |          --                |
-| **Spatial Interaction** |Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom.  |          --             |
+| **Spatial Interaction** |Specification:[1] Degree of freedom is one (Rotation of cleaning brush).------ Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom.  |  Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom. |
 
 ### 2
 | **Cleaning and storing unit** | Moving Unit | Casing and sensing Unit |
 |------------|-----------------------|--------------|
 | **Material Interaction** |            --        |        --         |
 | **Data Interaction** |          --          |          --         |
-| **Spatial Interaction**|             --          | Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom.|
+| **Spatial Interaction**| Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom. | Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom.|
 
 
 ### 3
@@ -53,4 +53,4 @@
 |------------|-----------------------|--------------|
 | **Material Interaction**| -- | -- |
 | **Data Interaction** | Specification:  [1]. Sensors will detect obstacles within 20cm.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                .                                      [2]. The motor of brushes stops rotation when any obstacle detects within the 20cm | Specification: [1]. Sensors will detect obstacles within 20cm the bot will stop. [2]. Again starts when user command is given.  |
-| **Spatial Interaction** | Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom. |Specification: Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom. |
+| **Spatial Interaction** | Specification : [1] Degree of freedom is one (Rotation of cleaning brush).  [2] Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom. |Specification : Degree of freedom is zero .Subsystem are connected to each other with no degree of freedom. |
