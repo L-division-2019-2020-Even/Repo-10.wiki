@@ -43,8 +43,8 @@
 ### MOVING UNIT
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/2020-04-14%20(8).png)
 
-![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/2020-04-14%20(7).png)
-
+### CHART OF COMPLETE SIMULINK MODEL
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(24).png)
 ### CLEANING UNIT
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/WhatsApp%20Image%202020-04-15%20at%2010.33.18%20PM.jpeg)
