@@ -36,7 +36,7 @@
 
 
 # CIRCUIT DIAGRAM OF THE PROJECT
-![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(9).png)
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Circuit%20corr.png)
 
 # SIMULINK MODEL OF SUBSYSTEMS
 
