@@ -56,7 +56,7 @@ Step 1: Prepare a list of design function
 |3.      |It should stop and give indication if the obstacles present in front of it.|
 |4.      |It should collect the dust.                                                |
 
-Problem definition version 1.3:Design a floor sweeping machine which is able to do hygienic process. It should be portable and user friendly. Machine should not exceed the size 1 x 1 feet .It should not exceed Rs. 3000. Weight of the machine should be 2 to 2.5 kg and it should be delivered within 2 months. It should be able to clean the floor properly.  It should follow the user's command. It should stop and give indication if the obstacles present in front of it. 
+Problem definition version 1.3:Design a floor sweeping machine which is able to work properly. It should be portable and user friendly. Machine should not exceed the size 1 x 1 feet .It should not exceed Rs. 3000. Weight of the machine should be 2 to 2.5 kg and it should be delivered within 2 months. It should be able to clean the floor properly.  It should follow the user's command. It should stop and give indication if the obstacles present in front of it. 
 
 
 
