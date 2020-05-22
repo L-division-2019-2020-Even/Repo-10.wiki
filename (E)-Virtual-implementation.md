@@ -50,8 +50,7 @@
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/WhatsApp%20Image%202020-04-15%20at%2010.33.18%20PM.jpeg)
 
 # INTEGRATED SIMULINK MODEL OF THE PROJECT.
-![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(13).png)
-
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(31).png)
 # FUNCTION SPECIFICATIONS
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(14).png)
 
