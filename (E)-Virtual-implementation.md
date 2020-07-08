@@ -52,7 +52,7 @@
 # INTEGRATED SIMULINK MODEL OF THE PROJECT.
 ![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(31).png)
 # FUNCTION SPECIFICATIONS
-![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(14).png)
+![](https://github.com/L-division-2019-2020-Even/Repo-10/blob/master/Function%20specification.png)
 
 # BATTERY SIZING AND MOTOR SIZING
 
