@@ -78,10 +78,10 @@ Torque = T = F x R = 0.2205 N-m = 2.2484 kg-cm
 
 Total Torque = T x Factor of safety (FOS) = T x 1.5 = 3.3726 kg-cm
 
-Therefore , we require 2 30 rpm DC motor for the front wheels.
+Therefore , we require two 30 rpm DC motor for the front wheels.
 
 2. Brushes:
-We require three 200 rpm DC motors for brushes.
+We require three 120 rpm DC motors for brushes.
 
 Battery sizing
 
